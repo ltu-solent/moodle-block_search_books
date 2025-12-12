@@ -26,7 +26,7 @@ use block_search_books\helper;
 
 require_once('../../config.php');
 require_once($CFG->dirroot . '/mod/glossary/lib.php');
-require_once($CFG->libdir.'/searchlib.php');
+require_once($CFG->libdir . '/searchlib.php');
 
 $courseid = required_param('courseid', PARAM_INT);
 $query    = required_param('bsquery', PARAM_NOTAGS);

@@ -28,7 +28,6 @@ use search_parser;
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 class helper {
-
     /** @var int Max number of results per page */
     public const BOOKMAXRESULTSPERPAGE = 3;
 
@@ -77,7 +76,7 @@ class helper {
         // Set page limits.
         $limitfrom = $offset;
         $limitnum = 0;
-        if ( $offset >= 0 ) {
+        if ($offset >= 0) {
             $limitnum = self::BOOKMAXRESULTSPERPAGE;
         }
         $countentries = $DB->count_records_sql("select count(*) $fromsql $wheresql", $params);
@@ -98,9 +97,10 @@ class helper {
         foreach ($books as $book) {
             $cm = get_coursemodule_from_instance("book", $book->id, $course->id);
             $context = context_module::instance($cm->id);
-            if (($cm->visible || has_capability('moodle/course:viewhiddenactivities', $context)) &&
+            if (
+                ($cm->visible || has_capability('moodle/course:viewhiddenactivities', $context)) &&
                 has_capability('mod/book:read', $context)
-                ) {
+            ) {
                 $bookids[$book->id] = $book;
             }
         }

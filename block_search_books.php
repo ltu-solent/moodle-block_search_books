@@ -88,7 +88,7 @@ class block_search_books extends block_base {
             return null;
         }
 
-        $this->content = new stdClass;
+        $this->content = new stdClass();
         $this->content->text = '';
         $this->content->footer = '';
 

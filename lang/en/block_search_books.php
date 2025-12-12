@@ -41,4 +41,3 @@ $string['searchresults'] = 'Search book results';
 $string['searchsummary'] = 'Results <strong>{$a->min}</strong> - <strong>{$a->max}</strong> of about <strong>{$a->total}</strong> for "<strong>{$a->query}</strong>"';
 $string['seconds'] = 'seconds';
 $string['selectbooks'] = 'Select individual books to narrow your search results:';
-

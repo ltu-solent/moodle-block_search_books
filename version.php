@@ -24,12 +24,12 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version   = 2025021800;
-$plugin->requires  = 2022112800;
+$plugin->version   = 2025121200;
+$plugin->requires  = 2024100700;
 $plugin->component = 'block_search_books';
 $plugin->maturity = MATURITY_STABLE;
 $plugin->dependencies = [
     'mod_book'     => ANY_VERSION,
     'mod_glossary' => ANY_VERSION,
 ];
-$plugin->release = '4.1+';
+$plugin->release = '4.5+';
